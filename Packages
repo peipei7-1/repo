@@ -6,12 +6,12 @@ Author: 77mac
 Section: Tweaks
 Description: 时钟 App 闹钟列表导航栏居中一个切换按钮，有闹钟开着显示「一键关闭」、全关着显示「一键开启」，一键切换全部闹钟（含睡眠闹钟）。
 Architecture: iphoneos-arm64
-Version: 1.0.0-4
+Version: 1.0.1
 Installed-Size: 356
 Icon: https://peipei7-1.github.io/repo/icons/com.77mac.alarmallon.png
 Depiction: https://peipei7-1.github.io/repo/depictions/com.77mac.alarmallon.json
 SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.77mac.alarmallon.json
-Filename: debs/com.77mac.alarmallon_1.0.0-4.deb
-Size: 20350
-SHA256: c4e26effcccf96687d53d3a8f61d0b54a21f2b4a2077b2f44ed71a3d6c08c41a
-MD5sum: da005632ad013c09d6ce26de7579452a
+Filename: debs/com.77mac.alarmallon_1.0.1.deb
+Size: 20352
+SHA256: 84f3c14ef176bae43cc725d7db60570745c21250c7caa1343f160eeeadcc2176
+MD5sum: 8cbdd417f18711785134d093cf2045b6
