@@ -7,14 +7,14 @@ iOS 越狱插件源(Sileo / Zebra 兼容),基于 GitHub Pages 托管。
 ## 源地址
 
 ```
-https://peipei7-1.github.io/repo/
+https://zl675503-png.github.io/repo/
 ```
 
 在 Sileo 中:**Sources** → **+** → 输入上面的地址 → Add Source。
 
-- GitHub 仓库:`peipei7-1/repo`(public,main 分支,Pages 从根目录发布)
-- 本地克隆目录:`/Users/77mac/WorkBuddy/2026-11-24-13-11-58/repo`
-- gh 已登录:`peipei7-1`
+- GitHub 仓库:`zl675503-png/repo`(public,main 分支,Pages 从根目录发布)
+- 本地克隆目录:`~/.repo`
+- 推送方式:`gh` 登录 `zl675503-png` 后用 `git push`,或用 PAT 临时凭证(不落盘)
 
 ## 目录结构
 
