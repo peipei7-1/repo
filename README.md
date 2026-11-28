@@ -92,7 +92,7 @@ CI 会多一个 `repo-bot` 的 `chore: regenerate package indexes` 提交,正常
 ### 7. 验证源已更新
 
 ```bash
-curl -s https://peipei7-1.github.io/repo/Packages | grep -B2 -A2 "com.77mac.demo"
+curl -s https://zl675503-png.github.io/peipi7/Packages | grep -B2 -A2 "com.77mac.demo"
 ```
 
 看到新版本号即成功。
