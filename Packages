@@ -1,3 +1,20 @@
+Package: 82flex.net.touchviz
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/TouchViz-Rootless/icon.png
+Name: 录屏轨迹Touch-Viz
+Description: 显示录屏轨迹，并附带拖尾效果
+Author: 来一杯82年的拉菲
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.8.1k
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/82flex.net.touchviz.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/82flex.net.touchviz.json
+Filename: debs/82flex.net.touchviz_2.8.1k.deb
+Size: 708844
+SHA256: 63828509b1947d09b2411424c2aa5b202aa0605abacea59bae87e97c3e2cc1ca
+MD5sum: 7ffaf8793817aa2a09b6af8bd36056a6
+
 Package: com.25mao.leftpan.rootless
 Version: 2.0
 Priority: optional
@@ -322,6 +339,46 @@ Size: 1936928
 SHA256: 91f08b2b17722cb71b7b3c1ee673525936b1b51bfd8182f0af6560f224a68fb7
 MD5sum: b773ae3613837623853f71b04c846e65
 
+Package: com.lenglengyu.libsupervipp
+Name: libllylly【会员依赖】
+Author: lenglengyu
+Description: 本源插件依赖。
+Depends: mobilesubstrate
+Maintainer: lenglengyu <lenglengyu@126.com>
+Architecture: iphoneos-arm
+Depiction: https://apt.167025.cn/packageInfo/libsupervip.html
+Sileodepiction: https://apt.167025.cn/packageInfo/libsupervipsileo
+Version: 3.0.5
+Installed-Size: 208
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.lenglengyu.libsupervipp.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.lenglengyu.libsupervipp.json
+Filename: debs/com.lenglengyu.libsupervipp_3.0.5.deb
+Size: 64038
+SHA256: 2ee48fa9820c34a7ca3cd808145003a6bba7f72f8aceab7b6bf3229cbfb529f1
+MD5sum: dc735996f21e3b79dc9102bb5543f36d
+
+Package: com.lenglengyu.vpnplus
+Name: VPN Plus【VPN助手】
+Author: lenglengyu
+Description: 各种梯子破解工具，仅供会员使用。
+Depends: mobilesubstrate, preferenceloader, com.lenglengyu.libsupervipp(>= 3.0.0)
+Conflicts: com.lenglengyu.bananahook, com.lenglengyu.sofastvpnhook, com.lenglengyu.zsjsqpro, com.lenglengyu.telescopevpn, com.lenglengyu.wepnhook, com.lenglengyu.letsvpnpro, com.lenglengyu.sealprohook, com.lenglengyu.ltzvpnpro, com.lenglengyu.deepvpn, com.lenglengyu.firstvpn, com.lenglengyu.quickrunvpn, com.lenglengyu.planevpn, com.lenglengyu.basevpn, com.lenglengyu.kuaimvpn
+Maintainer: lenglengyu <lenglengyu@126.com>
+Icon: file:///Library/PreferenceBundles/vpnplus.bundle/icon@2x.png
+Depiction: https://repo.lenglengyu.top/packageInfo/vpnplus.html
+Sileodepiction: https://repo.lenglengyu.top/packageInfo/vpnplussileo
+Architecture: iphoneos-arm
+Version: 3.1.9
+Installed-Size: 3528
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.lenglengyu.vpnplus.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.lenglengyu.vpnplus.json
+Filename: debs/com.lenglengyu.vpnplus_3.1.9.deb
+Size: 1337670
+SHA256: df59927270c587b41a17b99c7406271274d9ad9edaa34c249d67463a8b7e70ef
+MD5sum: 2f5c5dfcee4ac18f67149417804a52c5
+
 Package: com.mrgcgamer.libgcuniversal
 Installed-Size: 380
 Maintainer: MrGcGamer
@@ -341,6 +398,59 @@ Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
 Size: 123528
 SHA256: 60407f4159bc396c0ef3016a0db3bb31e40a2feb99eb828d824915afb4d21c98
 MD5sum: 7a6eeb707953b8339cc442f560314b7d
+
+Package: com.niceios.aperture-roothide
+Description: 一款真正的灵动岛插件,不止通知上岛.
+Version: 1.0.3.6-215
+Maintainer: niceios
+Depends: mobilesubstrate,com.niceios.nicehelper-roothide(>=6.9),preferenceloader
+Architecture: iphoneos-arm64e
+Installed-Size: 9052
+Name: Nice真灵动岛【Roothide】
+Author: niceios
+Sponsor: niceios
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.niceios.aperture-roothide.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.niceios.aperture-roothide.json
+Filename: debs/com.niceios.aperture-roothide_1.0.3.6-215.deb
+Size: 2530772
+SHA256: 106624f364a364f9645017c03281f5c3e7bfdce911d496a9d7aec100a5116efb
+MD5sum: 3d4663d5d5003ec0515eb4aa81b36f5b
+
+Package: com.niceios.nicebarx17-roothide
+Description: 状态栏插件.
+Version: 1.0.0.7-3
+Maintainer: niceios
+Depends: mobilesubstrate,com.niceios.nicehelper-roothide(>=6.9),preferenceloader
+Architecture: iphoneos-arm64e
+Installed-Size: 15192
+Name: NiceBarX(iOS17)【Roothide】
+Author: niceios
+Sponsor: niceios
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.niceios.nicebarx17-roothide.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.niceios.nicebarx17-roothide.json
+Filename: debs/com.niceios.nicebarx17-roothide_1.0.0.7-3.deb
+Size: 4327392
+SHA256: f0bf170d958597f4c805a9e99ba1d8b18ec33a9ddce7b550795713d52d082aa8
+MD5sum: 064a431a54aca27bc3781ef798368ca8
+
+Package: com.niceios.nicehelper-roothide
+Description: nice插件依赖组件.
+Version: 6.9-9
+Maintainer: niceios
+Architecture: iphoneos-arm64e
+Installed-Size: 2540
+Name: NiceHelper【Roothide】
+Author: niceios
+Sponsor: niceios
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.niceios.nicehelper-roothide.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.niceios.nicehelper-roothide.json
+Filename: debs/com.niceios.nicehelper-roothide_6.9-9.deb
+Size: 734740
+SHA256: ccd38ca0ea8a0d1f94ab97ab261bfedf703f818b8cec4ac67f0b49d83af40ff4
+MD5sum: 011ff4cdd7857ed8bf6a7e88cc9886e4
 
 Package: com.opa334.altlist
 Installed-Size: 340
@@ -541,6 +651,27 @@ Filename: debs/com.xybp888.callassist17.roothide_2.8.0.deb
 Size: 3739524
 SHA256: ab73468a3a5db0b9d13af51e30f873650eeae0664fa7dc69ef4648aa6c0d0f00
 MD5sum: fbfba9ba61301a4be39ff544e0fc8814
+
+Package: com.yourepo.llyy.supervip
+Name: SuperVIP
+Author: lenglengyu
+Description: 超级影视助手，av无限看，直播破解收费。
+Depends: mobilesubstrate, preferenceloader, com.lenglengyu.libsupervipp(>= 3.0.0)
+Conflicts: com.wxhbts.supervip, com.wxhbts.supervip1, com.wxhbts.supervip2, com.cydiavip.supervip, com.lenglengyu.zaolaotouwxk, com.lenglengyu.niuhspwxkhook, com.lenglengyu.xnspwxkhook, com.lenglengyu.cmzbpro, com.lenglengyu.miaizbpro, com.lenglengyu.wdsrjpro, com.lenglengyu.xrzbpro, com.lenglengyu.kuaihuosphook, com.lenglengyu.shenshipro
+Maintainer: lenglengyu <lenglengyu@126.com>
+Icon: file:///Library/PreferenceBundles/supervip.bundle/icon@2x.png
+Depiction: https://repo.lenglengyu.top/packageInfo/supervip.html
+Sileodepiction: https://repo.lenglengyu.top/packageInfo/supervipsileo
+Architecture: iphoneos-arm
+Version: 4.5.7
+Installed-Size: 7328
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.yourepo.llyy.supervip.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.yourepo.llyy.supervip.json
+Filename: debs/com.yourepo.llyy.supervip_4.5.7.deb
+Size: 3168864
+SHA256: 091f084326009921f3c6c6e6b3b9aa1150f965dd76e61382fec35950b1ed94e2
+MD5sum: 4ced2d28bf8ccc6c41ec6c18afa19a45
 
 Package: ellekit
 Priority: optional
