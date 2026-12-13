@@ -15,3 +15,20 @@ Filename: debs/com.77mac.alarmallon_1.0.1.deb
 Size: 20352
 SHA256: 84f3c14ef176bae43cc725d7db60570745c21250c7caa1343f160eeeadcc2176
 MD5sum: 8cbdd417f18711785134d093cf2045b6
+
+Package: com.wacljcr.restartcctop
+Name: 重启/注销（控制中心顶部按钮）
+Description: 控制中心右上角电量文字上方电源按钮，点击/长按弹注销、重启、关机菜单并真正执行；按钮随控制中心下拉出现、收起消失。电源菜单内「查看诊断」直接导出日志，不依赖设置。
+Maintainer: wacljcr
+Author: wacljcr
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0.17
+Installed-Size: 432
+Depiction: https://zl675503-png.github.io/peipi7/depictions/com.wacljcr.restartcctop.json
+SileoDepiction: https://zl675503-png.github.io/peipi7/depictions/com.wacljcr.restartcctop.json
+Filename: debs/com.wacljcr.restartcctop_1.0.17.deb
+Size: 67146
+SHA256: 259d00735a782c91325529be013d42d0df62212efaa4b0fb86dc4c41e6276014
+MD5sum: a14ac1fe3e19288494b99601a127ad7b

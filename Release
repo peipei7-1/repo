@@ -2,15 +2,15 @@ Origin: 七七爱睡大懒觉
 Label: 七七爱睡大懒觉
 Suite: stable
 Codename: stable
-Date: Sat, 28 Nov 2026 14:07:14 +0000
+Date: Sun, 13 Dec 2026 08:21:40 +0000
 Architectures: iphoneos-arm64 iphoneos-arm all
 Components: main
 Description: 七七爱睡大懒觉的 iOS 越狱插件源
 MD5Sum:
- f59b4f56f1fb15ad4c20cdb3f6bd8345              863 Packages
- 80aed948745ed2ddfd1d41ea78c2a82c              567 Packages.gz
- 061796722a1c5263b8adb1e9c0ae8af9              618 Packages.bz2
+ ba422b30f4b669cc8e9b4faf068cac0a             1755 Packages
+ d6513203bd7d2155ae91dabde368c145              926 Packages.gz
+ 75d509e01be88ae13405938bd087b181             1034 Packages.bz2
 SHA256:
- db81a37ea540973abf2527628847904cf6045d4486d26209ebec9aef1d34e02e              863 Packages
- ffc5a08767925a71d35124e8da9e657c6f4f71d45d71f762cc63d23111104329              567 Packages.gz
- 5b554ef103e5fcfc9cdba15e6c229515c76b6601729e4d17dacb06663d14db39              618 Packages.bz2
+ a8c36375d12d9dd948a4593d450b61015d24f34f95601821fef22fa97fc8fa9a             1755 Packages
+ 100d0a180c1d7369327fbff6507ebf66c6070e836c704c821323260ffde06839              926 Packages.gz
+ 5bd3da37b5170ebd57b0de74845476fe5caa0d1b89b4a57bbe75eaa2c2edcdeb             1034 Packages.bz2
