@@ -148,6 +148,104 @@ Size: 1936928
 SHA256: 91f08b2b17722cb71b7b3c1ee673525936b1b51bfd8182f0af6560f224a68fb7
 MD5sum: b773ae3613837623853f71b04c846e65
 
+Package: com.mrgcgamer.libgcuniversal
+Installed-Size: 380
+Maintainer: MrGcGamer
+Architecture: iphoneos-arm64e
+Version: 1.7.0
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Pre-Depends: rootless-compat (>= 0.9)
+Description: An awesome library of some sort!!
+Name: LibGcUniversal
+Author: MrGcGamer
+Tag: role::developer
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/com.mrgcgamer.libgcuniversal.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.mrgcgamer.libgcuniversal.json
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Size: 123528
+SHA256: 60407f4159bc396c0ef3016a0db3bb31e40a2feb99eb828d824915afb4d21c98
+MD5sum: 7a6eeb707953b8339cc442f560314b7d
+
+Package: com.opa334.altlist
+Installed-Size: 340
+Maintainer: opa334
+Architecture: iphoneos-arm64e
+Version: 1.0.11
+Depends: firmware (>= 7.0)
+Description: A modern AppList alternative
+Name: AltList
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
+Author: opa334
+Tag: role::developer
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/com.opa334.altlist.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.opa334.altlist.json
+Filename: debs/com.opa334.altlist_1.0.11_iphoneos-arm64e.deb
+Size: 59306
+SHA256: 826732cebdd2ed3ed5d20e901c20894754efb000a191a890c5444b8c8f733757
+MD5sum: 52ea5b5e3edb6c30397dd486ec7c0511
+
+Package: com.opa334.ccsupport
+Installed-Size: 716
+Maintainer: opa334
+Architecture: iphoneos-arm64e
+Version: 1.3.13-2-15+debug
+Replaces: com.ioscreatix.silo
+Provides: com.ioscreatix.silo
+Depends: mobilesubstrate, firmware (>= 11.0)
+Conflicts: com.ioscreatix.silo
+Description: Support tweak for CC modules!
+Name: CCSupport
+Author: opa334
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/com.opa334.ccsupport.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.opa334.ccsupport.json
+Filename: debs/com.opa334.ccsupport_1.3.13-2-15_2Bdebug_iphoneos-arm64e.deb
+Size: 176844
+SHA256: abadc0d65d058b07ec56450b449dfcdba83c82ebe8c8007df974d2b50f63765d
+MD5sum: 453647fc04cc27f56251e7b8962abda8
+
+Package: com.opa334.libsandy
+Installed-Size: 468
+Maintainer: opa334
+Architecture: iphoneos-arm64e
+Version: 1.1.6-4
+Description: Securely extend the sandbox of system processes and user applications
+Name: libSandy
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
+Author: opa334
+Tag: role::developer
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/com.opa334.libsandy.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.opa334.libsandy.json
+Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64e.deb
+Size: 45996
+SHA256: 3b22f89afa6811633f4eeba7ac3aa3fcde32ea4320ca248b3a80188d23617df7
+MD5sum: 79ce3b491989d0e775cc324cd8a906f6
+
+Package: com.roothide.patcher
+Installed-Size: 4124
+Maintainer: roothide
+Architecture: iphoneos-arm64e
+Version: 2.1.4-1+debug
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil (>= 0.2.2-1), uikittools (>= 2.1.6-4)
+Description: patch rootless package to roothide, not work for all packages.
+Name: RootHide Patcher
+Author: roothide
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Depiction: https://github.com/roothide/RootHidePatcher
+Support: https://github.com/roothide/RootHidePatcher
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/com.roothide.patcher.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.roothide.patcher.json
+Filename: debs/com.roothide.patcher_2.1.4-1_2Bdebug_iphoneos-arm64e.deb
+Size: 2823170
+SHA256: 18152a94d14bf72c7b5bf294f0fe0543ce3d38f7080a405d007251fdc0f209bb
+MD5sum: 9a3a10eab6da0dfd99f99a17f9cd27fb
+
 Package: com.wacljcr.restartcctop
 Name: 重启/注销（控制中心顶部按钮）
 Description: 控制中心右上角电量文字上方电源按钮，点击/长按弹注销、重启、关机菜单并真正执行；按钮随控制中心下拉出现、收起消失。电源菜单内「查看诊断」直接导出日志，不依赖设置。
@@ -164,3 +262,230 @@ Filename: debs/com.wacljcr.restartcctop_1.0.17.deb
 Size: 67146
 SHA256: 259d00735a782c91325529be013d42d0df62212efaa4b0fb86dc4c41e6276014
 MD5sum: a14ac1fe3e19288494b99601a127ad7b
+
+Package: ellekit
+Priority: optional
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Architecture: iphoneos-arm64e
+Version: 1.2-1
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Breaks: com.opa334.libsandy (<= 1.1.6-3)
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Description: ElleKit tweak injection libraries and loader
+Name: ElleKit
+Author: Evelyn
+Icon: https://ellekit.space/logos/logo.png
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/ellekit.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/ellekit.json
+Filename: debs/ellekit_1.2-1_iphoneos-arm64e.deb
+Size: 414038
+SHA256: a7fa59f862b7070c6b0d4199a81fe5ca2ed90cfc41aa4bd5e4fa64e996ca4d00
+MD5sum: 25c5433ba1644dc006978f1148648012
+
+Package: file
+Priority: important
+Installed-Size: 100
+Maintainer: RootHide <RootHideDev@twitter>
+Architecture: iphoneos-arm64e
+Version: 5.43
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libmagic1 (= 5.43), liblzma5 (>= 5.2.5)
+Description: Recognize the type of data in a file using "magic" numbers
+ The file command is "a file type guesser", a command-line tool that
+ tells you in words what kind of data a file contains.
+ .
+ This package contains the file program itself.
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/file.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/file.json
+Filename: debs/file_5.43_iphoneos-arm64e.deb
+Size: 23328
+SHA256: c9bb6c2e1f7d64c7a41944456d59febe0812b2d804924348671650baf5462776
+MD5sum: ea3e6ba94413f5df977ab4265fcf2511
+
+Package: gawk
+Priority: important
+Installed-Size: 3236
+Maintainer: RootHide <RootHideDev@twitter>
+Architecture: iphoneos-arm64e
+Multi-Arch: foreign
+Version: 5.1.0-2
+Provides: awk
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libintl8, libreadline8, libmpfr6, libgmp10
+Description: GNU awk, a pattern scanning and processing language
+ `awk', a program that you can use to select particular records in a
+ file and perform operations upon them.
+ .
+ Gawk is the GNU Project's implementation of the AWK programming language.
+ It conforms to the definition of the language in the POSIX 1003.2 Command
+ Language And Utilities Standard. This version in turn is based on the
+ description in The AWK Programming Language, by Aho, Kernighan, and
+ Weinberger, with the additional features defined in the System V Release
+ 4 version of UNIX awk. Gawk also provides more recent Bell Labs awk
+ extensions, and some GNU-specific extensions.
+Homepage: http://www.gnu.org/software/gawk/
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/gawk.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/gawk.json
+Filename: debs/gawk_5.1.0-2_iphoneos-arm64e.deb
+Size: 1274806
+SHA256: db91a471f6f5dc57b6d312d904c792d2cf9ccf7c2ec2bdac707727dc492e7b4c
+MD5sum: dbbfa9bfeb80848aa05cb889ebcad10d
+
+Package: libmagic1
+Priority: important
+Installed-Size: 7996
+Maintainer: RootHide <RootHideDev@twitter>
+Architecture: iphoneos-arm64e
+Version: 5.43
+Replaces: file (<< 5.43)
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), liblzma5 (>= 5.2.5)
+Conflicts: file (<< 5.43)
+Description: Recognize the type of data in a file using "magic" numbers - library
+ This library can be used to classify files according to magic number
+ tests. It implements the core functionality of the file command.
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/libmagic1.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/libmagic1.json
+Filename: debs/libmagic1_5.43_iphoneos-arm64e.deb
+Size: 687514
+SHA256: 9660091fd990e4430924486df7220a37dbd00ff73241ed87a5b50af00f2f7ea4
+MD5sum: 301dba213388a52f6c4229331d6ddceb
+
+Package: libmpfr6
+Priority: optional
+Installed-Size: 516
+Maintainer: RootHide <RootHideDev@twitter>
+Architecture: iphoneos-arm64e
+Version: 4.1.0
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libgmp10
+Description: multiple precision floating-point computation
+ MPFR provides a library for multiple-precision floating-point computation
+ with correct rounding.  The computation is both efficient and has a
+ well-defined semantics. It copies the good ideas from the
+ ANSI/IEEE-754 standard for double-precision floating-point arithmetic
+ (53-bit mantissa).
+Homepage: https://www.mpfr.org
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/libmpfr6.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/libmpfr6.json
+Filename: debs/libmpfr6_4.1.0_iphoneos-arm64e.deb
+Size: 308410
+SHA256: 9b368af8ca414bd64e2985d933e3de2b5d091a9253d19cb13058f4cdcdcce792
+MD5sum: 54a835335cc90fea3885c9ac1d02c4ec
+
+Package: libxar1
+Priority: optional
+Installed-Size: 144
+Maintainer: RootHide <RootHideDev@twitter>
+Architecture: iphoneos-arm64e
+Version: 1.8.0.487.100.1-1
+Replaces: xar (<< 1.8.0.487.100.1-1)
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libssl3
+Conflicts: xar (<< 1.8.0.487.100.1-1)
+Description: eXtensible ARchive format - dynamic library
+Homepage: https://mackyle.github.io/xar/
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/libxar1.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/libxar1.json
+Filename: debs/libxar1_1.8.0.487.100.1-1_iphoneos-arm64e.deb
+Size: 52644
+SHA256: 1f716e79edd74863900cfbc669ca96f73acc3e3e8326757e0c556ab678035ed3
+MD5sum: df75b614363dc732ab03e954628e434b
+
+Package: plutil
+Installed-Size: 124
+Maintainer: roothide <roothideDev@twitter>
+Architecture: iphoneos-arm64e
+Version: 0.2.2+2
+Provides: com.bingner.plutil (= 0.2.2+2)
+Depends: roothide (>= 0.0.9), libiosexec1 (>= 1.3.1-2)
+Conflicts: com.ericasadun.utilities, com.bingner.plutil
+Description: Utility for creating and editing Apple property list files.
+Author: Samuel Bingner
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/plutil.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/plutil.json
+Filename: debs/plutil_0.2.2_2B2_iphoneos-arm64e.deb
+Size: 36034
+SHA256: 8d3ef8261e260dfa4f55ca4a426dfe4d84d30af9b8d3714dae43ad3e6f7db2af
+MD5sum: 29b14c28f831a7bb7437f8073e859d6e
+
+Package: preferenceloader
+Installed-Size: 340
+Maintainer: ProcursusTeam <support@procurs.us>
+Architecture: iphoneos-arm64e
+Version: 2.2.8
+Depends: mobilesubstrate
+Description: load preferences in style
+Author: Dhinak G <dhinak@dhinak.net>
+Name: PreferenceLoader
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/preferenceloader.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/preferenceloader.json
+Filename: debs/preferenceloader_2.2.8_iphoneos-arm64e.deb
+Size: 39088
+SHA256: 6b8976fdfcd0401b0bab1a35a7257f6eb9aee37585169f631c3fe6877d033dd3
+MD5sum: 5cf84a7d1af03a7323389699d667245e
+
+Package: re.frida.server
+Priority: optional
+Installed-Size: 60808
+Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
+Architecture: iphoneos-arm64e
+Version: 16.2.1
+Pre-Depends: rootless-compat (>= 0.9)
+Conflicts: re.frida.server64
+Description: Observe and reprogram running programs.
+Name: Frida
+Homepage: https://frida.re/
+Author: Frida Developers <oleavr@nowsecure.com>
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/re.frida.server.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/re.frida.server.json
+Filename: debs/re.frida.server_16.2.1_iphoneos-arm64e.deb
+Size: 34856392
+SHA256: cca25d9b866abeaa3042c466f056236ebb8ed860293edcb0a7f83939b01a8805
+MD5sum: 4840e13525b13287ed3d3f41bd00669a
+
+Package: rootless-compat
+Installed-Size: 284
+Maintainer: roothide
+Architecture: iphoneos-arm64e
+Version: 2.0
+Depends: com.roothide.patchloader (>= 0.0.4)
+Description: Compat Layer for Rootless Tweaks
+Name: rootless-compat
+Author: roothide
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/rootless-compat.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/rootless-compat.json
+Filename: debs/rootless-compat_2.0_iphoneos-arm64e.deb
+Size: 93350
+SHA256: 08cc5451a1b15dee7faab620c6a88d25b459762715e713dd01c94cad2de5d0b5
+MD5sum: ace9ca2788db5d3ca79e3c61a8b14acf
+
+Package: ws.hbang.alderis
+Installed-Size: 6016
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Architecture: iphoneos-arm64e
+Version: 1.2.3-8+debug
+Replaces: org.thebigboss.libcolorpicker, me.nepeta.libcolorpicker
+Provides: org.thebigboss.libcolorpicker (= 99.0), me.nepeta.libcolorpicker (= 99.0)
+Depends: firmware (>= 12.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), uikittools
+Description: Color picker support library for tweaks
+Name: Alderis Color Picker
+Author: HASHBANG Productions <support@hbang.ws>
+Depiction: https://chariz.com/get/alderis
+Icon: https://img.chariz.cloud/icon/alderis/icon@3x.png
+Support: https://hashbang.productions/support/
+Tag: role::developer, compatible_min::ios12.0
+dev: hbang
+Section: 越狱必备插件
+Depiction: https://peipei7-1.github.io/repo/depictions/ws.hbang.alderis.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/ws.hbang.alderis.json
+Filename: debs/ws.hbang.alderis_1.2.3-8_2Bdebug_iphoneos-arm64e.deb
+Size: 1744732
+SHA256: e60962c80ce7abf048965f18628659acdd06e8c49cade86fb73bfdf97fdfc9ee
+MD5sum: 210ca1d2dd1ed492331fc33901e93659

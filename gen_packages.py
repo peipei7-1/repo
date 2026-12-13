@@ -44,6 +44,27 @@ INDEX_FILES = ("Packages", "Packages.gz", "Packages.bz2")
 # Set to None (or env REPO_SECTION="") to keep the original control value.
 SECTION_OVERRIDE = os.environ.get("REPO_SECTION", "Tweaks") or None
 
+# Per-package Section overrides: packages listed here show under their mapped
+# category in Sileo; everything else falls back to SECTION_OVERRIDE ("Tweaks").
+SECTION_MAP = {
+    "ellekit": "越狱必备插件",
+    "rootless-compat": "越狱必备插件",
+    "preferenceloader": "越狱必备插件",
+    "com.opa334.libsandy": "越狱必备插件",
+    "com.opa334.ccsupport": "越狱必备插件",
+    "com.opa334.altlist": "越狱必备插件",
+    "ws.hbang.alderis": "越狱必备插件",
+    "com.mrgcgamer.libgcuniversal": "越狱必备插件",
+    "com.roothide.patcher": "越狱必备插件",
+    "file": "越狱必备插件",
+    "gawk": "越狱必备插件",
+    "libmagic1": "越狱必备插件",
+    "libmpfr6": "越狱必备插件",
+    "libxar1": "越狱必备插件",
+    "plutil": "越狱必备插件",
+    "re.frida.server": "越狱必备插件",
+}
+
 
 def read_deb_control(path):
     """Extract the control file bytes from a .deb (ar archive)."""
@@ -134,13 +155,19 @@ def main():
             fields = parse_control(read_deb_control(full))
             fields = [(k, v) for k, v in fields if k.lower() != "sha256"]
 
-            # Normalize Section so the repo exposes a single category
-            if SECTION_OVERRIDE:
+            # Normalize Section: per-package map first, then the global override
+            pkg_name = next((v for k, v in fields if k.lower() == "package"), None)
+            if pkg_name in SECTION_MAP:
+                section = SECTION_MAP[pkg_name]
+            elif SECTION_OVERRIDE:
+                section = SECTION_OVERRIDE
+            else:
+                section = None
+            if section is not None:
                 fields = [(k, v) for k, v in fields if k.lower() != "section"]
-                fields.append(("Section", SECTION_OVERRIDE))
+                fields.append(("Section", section))
 
             # Auto-detect optional Icon / Depiction by Package name
-            pkg_name = next((v for k, v in fields if k.lower() == "package"), None)
             if pkg_name:
                 icon = os.path.join(ICON_DIR, pkg_name + ".png")
                 if os.path.isfile(icon):
