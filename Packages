@@ -1,3 +1,19 @@
+Package: com.25mao.leftpan.rootless
+Version: 2.0
+Priority: optional
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.4)
+Architecture: iphoneos-arm64
+Name: 左滑返回-Rootless
+Author: Mao
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.25mao.leftpan.rootless.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.25mao.leftpan.rootless.json
+Filename: debs/com.25mao.leftpan.rootless_2.0_iphoneos-arm64.deb
+Size: 34636
+SHA256: 986c40d36cb0b07aaca96ec63a5da36fd0b4c9c8189cd67fc7591765644ebcd3
+MD5sum: 10aec6a53eef60ad032f5946bc78890e
+
 Package: com.77mac.alarmallon
 Name: 闹钟一键全开
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
@@ -36,6 +52,80 @@ Size: 117332
 SHA256: 6a6b4491e987cfbbc4459be6e6a156e9e519bfa0ed57b5914b345f6427a9bbcc
 MD5sum: 6b0812f0b8e8170ddb505f8478b8976b
 
+Package: com.axs.animate
+Name: Animate
+Description: 为 iOS 15 及以上系统带来 iOS 27 风格的应用切换和通知中心动画，支持自定义动画效果、速度与强度。
+Maintainer: Axs
+Author: Axs
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://axs66.github.io/pro/icon/animate.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/animate/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-7
+Installed-Size: 536
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.axs.animate.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.axs.animate.json
+Filename: debs/com.axs.animate_5.2.0-7_iphoneos-arm64.deb
+Size: 70402
+SHA256: 4770793e747ec67233a8850b5e4ba79b63f789343749166e86ed52cb4a2c6d33
+MD5sum: e5aec1b94501e7f5c0d394e8dc74e6bc
+
+Package: com.axs.clean
+Name: AxsClean
+Description: 这是一款系统快速清理缓存工具，如果遇见清理失败的请去https://axs66.github.io/pro 越狱源长按“获取”选择V5.2.0-12版本安装，执行清理一次之后，再更新新版本。
+Maintainer: Axs & kanuo
+Author: Axs & kanuo
+Depends: firmware (>= 15.0)
+Icon: https://axs66.github.io/pro/icon/clean.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-14
+Installed-Size: 356
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.axs.clean.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.axs.clean.json
+Filename: debs/com.axs.clean_5.2.0-14_iphoneos-arm64.deb
+Size: 54426
+SHA256: 9a5ca48a9a9a6e3423ab54aef9ffe83a44201007aa7fc5c25e0b3663336417d8
+MD5sum: db72cafd4d9907082b37e7ff7ab70571
+
+Package: com.axs.cpufree
+Name: CPU Free
+Description: 一个强大的 iOS 温控管理插件，接管系统温控决策，让 iPhone 发热时不再被强行降频、降亮度。
+ * 一、双防护层拦截
+ * 1. IOKit 层：拦截传感器温度读取、降频指令、限频属性写入和高温广播，从源头掐断降频动作；
+ * 2. ObjC 层：钩住内部决策类，阻止决策树评估、软化控制力度、改写热配置表，并把热状态重置为正常。
+ * 二、双功率模式
+ * 1. 防温控：减少降频、防止降亮度，重载场景尽量维持满血频率；
+ * 2. 低功耗：限制 CPU 最高 2016MHz，不抬高待机频率，兼顾省电与性能。
+ * 三、独立开关
+ * 1. CPU 防降频、屏幕防降亮度、屏蔽高温提醒（含设置内的散热建议）均可单独开关；
+ * 2. 保留 70°C 安全阀：温度超过 70°C 或读温失败时自动放行系统保护，防止异常发热与黑屏。
+ * 四、控制中心模块
+ * 1. 功率模式切换：一键在「防温控 / 低功耗」之间切换；
+ * 2. CPU实时频率：显示大核最大驻留档位（实际工作频率），低功耗模式下不超过上限 2016MHz。
+ * 五、状态栏显示
+ * 1. 状态栏显示大核实时频率 + 整机 CPU 占用率（形如 3468MHz 42%），文字颜色跟随状态栏；
+ * 2. 位置可用面板的「水平 / 垂直偏移」微调，避开其它状态栏插件。
+ * 六、机型适配
+ * 1. 内置 A11–A17 Pro 大核上限表（2390 / 2490 / 2650 / 3090 / 3230 / 3468 / 3780MHz），按机型自动匹配上限。
+Maintainer: Axs<qiaozhani000@163.com>
+Author: Axs<qiaozhani000@163.com>
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/cpufree.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-68
+Installed-Size: 1428
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.axs.cpufree.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.axs.cpufree.json
+Filename: debs/com.axs.cpufree_5.2.0-68_iphoneos-arm64.deb
+Size: 96040
+SHA256: 0d23abff9c0fa0cb6c0a46f5b099474a6b9767097440ed2727fba13d156d8e94
+MD5sum: 0d82b87a44eb8b394a31a4e7e14d2425
+
 Package: com.axs.snapper4
 Name: Snapper 4
 Description: 这是一款截图工具。
@@ -73,6 +163,90 @@ Filename: debs/com.axs.snapper4_5.2.0-67+pin1_iphoneos-arm64.deb
 Size: 654198
 SHA256: ae5cf5e8200efcb10385ba1422379190e9a4480622d9dc26b9b1e5aa62879118
 MD5sum: 6a9a378d39293e70a5fea0e5a4f91786
+
+Package: com.axs.tweakshub
+Name: TweaksHub
+Description: 集中收纳统一管理越狱插件与第三方 App 设置，支持插件自定义名称和图标。
+ * 设置首页同组并排两个入口：越狱插件 + 应用软件
+ * 自动隐藏其他插件的首页独立入口，整组收纳系统第三方 App 设置
+ * 越狱插件面板递归聚合所有已装插件设置
+ * 应用软件面板收录第三方 App 设置入口（点击仍进原生设置页）
+ * 支持 Prefs:root=TWEAKS_CELL / TWEAKS_APPS_CELL 深链直达
+ * 「附加功能」新增屏蔽部件与维修记录（隐藏非原装电池、维修记录相关提示行）
+ * 「附加功能」新增屏蔽系统更新提示（隐藏设置首页「现有 iOS xx 可用」行）
+ * 「附加功能」新增自定义插件名称与图标，图标放进 /var/mobile/Axs/TweaksHub/ 即可用
+Maintainer: Axs <qiaozhani000@163.com>
+Author: Axs <qiaozhani000@163.com>
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
+Icon: https://axs66.github.io/pro/icon/tweakshub.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-103
+Installed-Size: 796
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.axs.tweakshub.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.axs.tweakshub.json
+Filename: debs/com.axs.tweakshub_5.2.0-103_iphoneos-arm64.deb
+Size: 92294
+SHA256: 8f4e54aa9761ae4660cdbf8f3d4bc0cc9d693bd281f4c82394ce2c9e0b4b6aba
+MD5sum: aa575d85684377af6740b148a9e50beb
+
+Package: com.axs.wechatpro
+Name: Axs
+Description: 一款自用的微信插件，功能很简单:全局cell列表圆角+背景颜色+左右边距+聊天页面长按头像弹窗功能。
+Maintainer: Axs
+Author: Axs
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 5.2.0-100
+Installed-Size: 648
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/wechatpro/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.axs.wechatpro.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.axs.wechatpro.json
+Filename: debs/com.axs.wechatpro_5.2.0-100_iphoneos-arm64.deb
+Size: 86828
+SHA256: 09cd8fea7bfb9409b89b5977d871b5c33e54dd0e9facbfa00144f0a218f30821
+MD5sum: af6ebd188c95af587f8d6ddd624d909a
+
+Package: com.creaturecoding.libcspreferences
+Author: CreatureSurvive
+Architecture: iphoneos-arm64
+Maintainer: CreatureSurvive
+Description: A Preference Library that doesn't suck!
+Version: 1.5.8
+Name: libCSPreferences
+Installed-Size: 2332
+Pre-Depends: firmware (>= 8.0), com.ex.libsubstitute | mobilesubstrate
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.creaturecoding.libcspreferences.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.creaturecoding.libcspreferences.json
+Filename: debs/com.creaturecoding.libcspreferences_1.5.8_iphoneos-arm64.deb
+Size: 334332
+SHA256: 2e25b7ae3e7d7365b6f6f171730f874968ce2a8bd63074ee33eb824d6971ddd6
+MD5sum: abc3d9b4609ede8f0f083fe3057a1087
+
+Package: com.curtin.pkc.rootless
+Name: PKC
+Version: 0.9-8
+Description: AI对话、AI聊天分析、AI朋友圈分析、AI图像生成、AI视频生成、群管理Pro、标签Pro、显示群友真名字、群管标识、艾特提醒、动态群昵称、自定义API(图、文本、视频)、消息统计、加密对话、Bark消息推送、定时问候、JD自动签到、好友分析、会话分析、每天60s新闻快报、防撤回、退群监控、步数定时修改、朋友圈特别关注、自动更新微信状态、长头像、消息二次确认、拍一拍二次确认、艾特列表置顶群管理、按群员查找列表置顶群管理、群性别统计、关键词自动回复、转账自动收款、收款自动回复、批量退群、批量修改群昵称、自动通过好友请求、自动互删好友、id加好友、匿名艾特等 【提示: 本项目旨在学习 iOS 逆向的一点实践，不可使用于商业和个人其他意图。若使用不当，均由个人承担。如有侵权，请联系本人删除。】
+Depends: firmware (>= 5.0)
+Priority: optional
+Architecture: iphoneos-arm64
+Author: Curtin
+Homepage: https://axs66.github.io/pro
+Maintainer: curtinlv@126.com
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.curtin.pkc.rootless.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.curtin.pkc.rootless.json
+Filename: debs/com.curtin.pkc.rootless_0.9-8_iphoneos-arm64.deb
+Size: 1378500
+SHA256: e98a9e25d885742fb17c6b00bea26f18e03d5345db904ffc1b028d005559ea10
+MD5sum: af1ceacb80935b63ed6e188f64f6899d
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18
@@ -208,6 +382,25 @@ Size: 176844
 SHA256: abadc0d65d058b07ec56450b449dfcdba83c82ebe8c8007df974d2b50f63765d
 MD5sum: 453647fc04cc27f56251e7b8962abda8
 
+Package: com.opa334.choicy
+Name: Choicy
+Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Description: 指定屏蔽越狱插件，避免检测。
+Maintainer: opa334
+Author: opa334
+Architecture: iphoneos-arm64
+Version: 1.5.4-2
+Installed-Size: 1120
+Icon: https://axs66.github.io/pro/icon/choicy.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/choicy/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.opa334.choicy.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.opa334.choicy.json
+Filename: debs/com.opa334.choicy_1.5.4-2_iphoneos-arm64.deb
+Size: 162012
+SHA256: 1de756d5fbed898397984689280664739424ae1b9d81c78a67f3f461fee34eb0
+MD5sum: 16ee10333357bcd86614d004d8449ae9
+
 Package: com.opa334.libsandy
 Installed-Size: 468
 Maintainer: opa334
@@ -225,6 +418,24 @@ Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64e.deb
 Size: 45996
 SHA256: 3b22f89afa6811633f4eeba7ac3aa3fcde32ea4320ca248b3a80188d23617df7
 MD5sum: 79ce3b491989d0e775cc324cd8a906f6
+
+Package: com.pingfan.wechat
+Name: 虚拟视频
+Architecture: iphoneos-arm64
+Description: 抢红包,推送小助手,伪装计算器,备注用户头像,虚拟视频，全局长按导航栏快捷功能,等;修复转账金额移动复原，添加文字修改,语音包,一键已读,多端登录设备隐藏新增朋友圈转发、修改聊天时间等。
+Maintainer: 平凡
+Author: 平凡
+Depends: mobilesubstrate (>= 0.9.5000)
+Version: 2.2-8
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/pingfan/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.pingfan.wechat.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.pingfan.wechat.json
+Filename: debs/com.pingfan.wechat_2.2-8_iphoneos-arm64.deb
+Size: 1694284
+SHA256: 8f490cdc85c527fceacacac4a20974ca49ecc51aa58d27762cd1833bd09d8496
+MD5sum: aee82281c61732e7058f44e5d24d982e
 
 Package: com.roothide.patcher
 Installed-Size: 4124
@@ -246,6 +457,53 @@ Size: 2823170
 SHA256: 18152a94d14bf72c7b5bf294f0fe0543ce3d38f7080a405d007251fdc0f209bb
 MD5sum: 9a3a10eab6da0dfd99f99a17f9cd27fb
 
+Package: com.tencent.themebox
+Version: 3.0.9
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Name: 主题盒子-隐根
+Author: Mao
+Sponsor: admin@25mao.com
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.tencent.themebox.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.tencent.themebox.json
+Filename: debs/com.tencent.themebox_3.0.9.deb
+Size: 3655734
+SHA256: d05384ff21aadc9e62be5223d87bb957d4fd5ccbc67e14243265d4e866cde132
+MD5sum: e415e99dedf344dddf774eaee0eb27af
+
+Package: com.wacljcr.keyboardstatus
+Name: 键盘下方状态
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Maintainer: wacljcr
+Author: wacljcr
+Description: 给系统键盘底栏加一排常用按钮，打字不用再长按选字
+ 在系统键盘下方加一排按钮：全选、剪切、复制、粘贴、剪贴板历史、短语、光标左右移、短删、全删、撤销、收起键盘、快捷启动、文言文、切换输入法，共 16 个。每个都能单独开关，也能拖动排序；工具栏支持单排／双排、图标版／文字版，字号、间距、左右偏移与上下抬高都可调。
+ .
+ 【隐藏地球键】（合并自 HideGlobe，默认开启）：把系统键盘最左下角那个输入法切换键整个藏起来、同时禁用点击，底栏更干净也少误触；需要切输入法时用工具栏上的「切换」按钮代替，功能一样。开关随时可关，关掉后地球键原样回来。
+ .
+ 其他细节：
+ - 验证码 / 密码等纯数字、密码框场景自动隐藏工具栏；Flutter / React Native 应用不会被误判成「假输入框」
+ - 「全选」选中网址时，再点一下 = 复制 + 跳转
+ - 四种光标样式：系统默认 / 细竖线 / 横线 / Mac 拼音横线
+ - 复制网址三档：关闭 / 浮出「跳转网页」按钮（默认）/ 直接用指定浏览器打开，浏览器可自选
+ - 文言文转换与剪贴板历史均为本地实现，不联网
+ - 一键备份与恢复设置、诊断信息、设置内反馈入口
+ - 不注入 SpringBoard，空闲不轮询、不驻留，逐功能可关
+ .
+ 支持 iOS 15.0 – 16.6 的 rootless 越狱（Dopamine / Relaxin / RootHide）。设置入口：设置 → 键盘下方状态。遇到问题点右上角「反馈」，会自动带上机型与系统版本。
+Architecture: iphoneos-arm64
+Version: 1.4.48
+Installed-Size: 1308
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.wacljcr.keyboardstatus.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.wacljcr.keyboardstatus.json
+Filename: debs/com.wacljcr.keyboardstatus_1.4.48_iphoneos-arm64.deb
+Size: 439696
+SHA256: 8552d431dd6c71e5eaada04523c287f37c5a0b4fe2129929c1b7485485e8a911
+MD5sum: 70361122b87cf19ac5695f82d9274087
+
 Package: com.wacljcr.restartcctop
 Name: 重启/注销（控制中心顶部按钮）
 Description: 控制中心右上角电量文字上方电源按钮，点击/长按弹注销、重启、关机菜单并真正执行；按钮随控制中心下拉出现、收起消失。电源菜单内「查看诊断」直接导出日志，不依赖设置。
@@ -262,6 +520,27 @@ Filename: debs/com.wacljcr.restartcctop_1.0.17.deb
 Size: 67146
 SHA256: 259d00735a782c91325529be013d42d0df62212efaa4b0fb86dc4c41e6276014
 MD5sum: a14ac1fe3e19288494b99601a127ad7b
+
+Package: com.xybp888.callassist17.roothide
+Name: 电话助手iOS17-正式版(Roothide)
+Version: 2.8.0
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Depends: firmware (>= 17.0), preferenceloader, com.opa334.libsandy
+Conflicts: 
+Replaces: 
+Priority: optional
+Architecture: iphoneos-arm64e
+Author: xybp888
+dev: xybp888
+Homepage: 
+Maintainer: xybp888
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.xybp888.callassist17.roothide.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.xybp888.callassist17.roothide.json
+Filename: debs/com.xybp888.callassist17.roothide_2.8.0.deb
+Size: 3739524
+SHA256: ab73468a3a5db0b9d13af51e30f873650eeae0664fa7dc69ef4648aa6c0d0f00
+MD5sum: fbfba9ba61301a4be39ff544e0fc8814
 
 Package: ellekit
 Priority: optional
@@ -393,6 +672,24 @@ Filename: debs/libxar1_1.8.0.487.100.1-1_iphoneos-arm64e.deb
 Size: 52644
 SHA256: 1f716e79edd74863900cfbc669ca96f73acc3e3e8326757e0c556ab678035ed3
 MD5sum: df75b614363dc732ab03e954628e434b
+
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 5.2.0-27
+Author: Amy While & Axs <me@anamy.gay>
+Maintainer: Amy While <me@anamy.gay>
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Architecture: iphoneos-arm64
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/org.coolstar.sileo.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/org.coolstar.sileo.json
+Filename: debs/org.coolstar.sileo_5.2.0-27_iphoneos-arm64.deb
+Size: 2793368
+SHA256: c58150953f79fb5346b8012febfacb0262c5ec32bb4dda68b8b4b790240b29d9
+MD5sum: 2ff3789bfdcbfdb66c657cb557083375
 
 Package: plutil
 Installed-Size: 124
