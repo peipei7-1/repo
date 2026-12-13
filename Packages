@@ -8,9 +8,9 @@ Description: 时钟 App 闹钟列表导航栏居中一个切换按钮，有闹�
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 356
-Icon: https://zl675503-png.github.io/peipi7/icons/com.77mac.alarmallon.png
-Depiction: https://zl675503-png.github.io/peipi7/depictions/com.77mac.alarmallon.json
-SileoDepiction: https://zl675503-png.github.io/peipi7/depictions/com.77mac.alarmallon.json
+Icon: https://peipei7-1.github.io/repo/icons/com.77mac.alarmallon.png
+Depiction: https://peipei7-1.github.io/repo/depictions/com.77mac.alarmallon.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.77mac.alarmallon.json
 Filename: debs/com.77mac.alarmallon_1.0.1.deb
 Size: 20352
 SHA256: 84f3c14ef176bae43cc725d7db60570745c21250c7caa1343f160eeeadcc2176
@@ -26,8 +26,8 @@ Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.17
 Installed-Size: 432
-Depiction: https://zl675503-png.github.io/peipi7/depictions/com.wacljcr.restartcctop.json
-SileoDepiction: https://zl675503-png.github.io/peipi7/depictions/com.wacljcr.restartcctop.json
+Depiction: https://peipei7-1.github.io/repo/depictions/com.wacljcr.restartcctop.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.wacljcr.restartcctop.json
 Filename: debs/com.wacljcr.restartcctop_1.0.17.deb
 Size: 67146
 SHA256: 259d00735a782c91325529be013d42d0df62212efaa4b0fb86dc4c41e6276014

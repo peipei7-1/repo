@@ -35,7 +35,7 @@ DESCRIPTION = os.environ.get("REPO_DESCRIPTION", "七七爱睡大懒觉的 iOS �
 ARCHITECTURES = os.environ.get("REPO_ARCHITECTURES", "iphoneos-arm64 iphoneos-arm all")
 
 # Icon / Depiction URL base (GitHub Pages address)
-BASE_URL = os.environ.get("REPO_BASE_URL", "https://zl675503-png.github.io/peipi7").rstrip("/")
+BASE_URL = os.environ.get("REPO_BASE_URL", "https://peipei7-1.github.io/repo").rstrip("/")
 
 INDEX_FILES = ("Packages", "Packages.gz", "Packages.bz2")
 
