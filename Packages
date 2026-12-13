@@ -15,6 +15,25 @@ Size: 708844
 SHA256: 63828509b1947d09b2411424c2aa5b202aa0605abacea59bae87e97c3e2cc1ca
 MD5sum: 7ffaf8793817aa2a09b6af8bd36056a6
 
+Package: cn.octoforce.copyvault
+Name: CopyVault(激活码版)
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.9.0
+Installed-Size: 6380
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/cn.octoforce.copyvault.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/cn.octoforce.copyvault.json
+Filename: debs/cn.octoforce.copyvault_1.9.0.deb
+Size: 1706952
+SHA256: 26453fc418aa4d7b7986901d3112f5f117b8c69ab8e43894b8d420b5737ad996
+MD5sum: 28714525eeb38495089d5989142edee0
+
 Package: com.25mao.leftpan.rootless
 Version: 2.0
 Priority: optional
@@ -30,6 +49,32 @@ Filename: debs/com.25mao.leftpan.rootless_2.0_iphoneos-arm64.deb
 Size: 34636
 SHA256: 986c40d36cb0b07aaca96ec63a5da36fd0b4c9c8189cd67fc7591765644ebcd3
 MD5sum: 10aec6a53eef60ad032f5946bc78890e
+
+Package: com.25mao.wcplugins.rootlesss
+Description: 微信插件管理
+ * 收纳第三方微信插件
+ * 位于微信右下角“我”-“插件”
+ * 部分微信插件不支持收纳
+Version: 0.1-3
+Priority: optional
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Architecture: iphoneos-arm64
+Name: 微信插件管理
+Author: Mao
+Sponsor: admin@25mao.com
+Replaces: com.25mao.wcplugins.rootless
+Provides: com.25mao.wcplugins.rootless
+Conflicts: com.25mao.wcplugins.rootless
+icon: https://TrollStoreX.Github.io/sileodepiction/wcplugins/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/wcplugins/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.25mao.wcplugins.rootlesss.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.25mao.wcplugins.rootlesss.json
+Filename: debs/com.25mao.wcplugins.rootlesss_0.1-3.deb
+Size: 19780
+SHA256: 27be294859561ca45cd8c153dcc92b4d5ef84feac227853426fe2413b2ca48f2
+MD5sum: dec55d88a2eaf90002de5c2782eb579f
 
 Package: com.77mac.alarmallon
 Name: 闹钟一键全开
@@ -265,6 +310,24 @@ Size: 1378500
 SHA256: e98a9e25d885742fb17c6b00bea26f18e03d5345db904ffc1b028d005559ea10
 MD5sum: af1ceacb80935b63ed6e188f64f6899d
 
+Package: com.dao.cchide
+Name: CCLess++(Bootstrap)
+Depends: firmware (>= 17.0), mobilesubstrate, com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Description: 适合iOS17(Bootstrap)的超级控制中心模块集合！
+Maintainer: 妖刀
+Author: 妖刀
+Version: 2.1
+Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration, com.hk.roothide.cc, com.hk.rootless.cc
+Pre-Depends: rootless-compat(>= 0.9)
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.dao.cchide.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.dao.cchide.json
+Filename: debs/com.dao.cchide_2.1.deb
+Size: 492604
+SHA256: c61432d648107cb61f90dada4c79a50d59a64028cdd3dab1755f6bd3e317c49d
+MD5sum: d2dc03fab0ef4dbb130106099087d32e
+
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18
 Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
@@ -339,6 +402,27 @@ Size: 1936928
 SHA256: 91f08b2b17722cb71b7b3c1ee673525936b1b51bfd8182f0af6560f224a68fb7
 MD5sum: b773ae3613837623853f71b04c846e65
 
+Package: com.exile90.icleanerpros
+Maintainer: Ivano Bilenchi
+Architecture: iphoneos-arm64
+Version: 7.10.0
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Description: iCleaner Pro
+ * 垃圾清理工具，启动项管理等
+ * The first real iOS system cleanup and management utility
+Author: Ivano Bilenchi
+Name: iCleaner Pro
+Icon: https://TrollStoreX.Github.io/sileodepiction/iCleanerPro/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/iCleanerPro/js.json
+Conflicts: com.exile90.icleanerpro, org.altervista.exilecom.icleaner
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.exile90.icleanerpros.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.exile90.icleanerpros.json
+Filename: debs/com.exile90.icleanerpros_7.10.0.deb
+Size: 977640
+SHA256: 94fb4a83e97aad7be17bf2a477d70f5256043b991e1a0884cb9198a95fed01cd
+MD5sum: af1013a03f20c26c3047a4ef80ada523
+
 Package: com.lenglengyu.libsupervipp
 Name: libllylly【会员依赖】
 Author: lenglengyu
@@ -378,6 +462,25 @@ Filename: debs/com.lenglengyu.vpnplus_3.1.9.deb
 Size: 1337670
 SHA256: df59927270c587b41a17b99c7406271274d9ad9edaa34c249d67463a8b7e70ef
 MD5sum: 2f5c5dfcee4ac18f67149417804a52c5
+
+Package: com.liuf.jpyj
+Installed-Size: 280
+Maintainer: liuf
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Depends: mobilesubstrate
+Description: 修改系统键盘圆角 Modify the keyboard icon to have rounded corners.
+Name: 修改系统键盘圆角
+Author: liuf
+icon: https://TrollStoreX.Github.io/sileodepiction/keyboard/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/keyboard/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.liuf.jpyj.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.liuf.jpyj.json
+Filename: debs/com.liuf.jpyj_0.0.1.deb
+Size: 3764
+SHA256: 9ff289357fdf086cc4f7ee765fbacf151dc864770e2131a5f2834eb3e57ebc22
+MD5sum: c615ecfd3b17037ad41a76d2939b99af
 
 Package: com.mrgcgamer.libgcuniversal
 Installed-Size: 380
@@ -673,6 +776,26 @@ Size: 3168864
 SHA256: 091f084326009921f3c6c6e6b3b9aa1150f965dd76e61382fec35950b1ed94e2
 MD5sum: 4ced2d28bf8ccc6c41ec6c18afa19a45
 
+Package: com.udevs.dockx
+Name: DockX
+Depends: mobilesubstrate, preferenceloader, firmware(>=14.0)
+Description: Pasteboard shortcuts on your keyboard dock!
+Maintainer: udevs
+Author: udevs
+Conflicts: com.restiveconch.actionbar
+Icon: https://udevsharold.github.io/repo/depictions/com.udevs.dockx/icon/icon.png
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.udevs.dockx/depiction.json
+Architecture: iphoneos-arm64
+Version: 2.6.2
+Installed-Size: 2068
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.udevs.dockx.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.udevs.dockx.json
+Filename: debs/dockx.deb
+Size: 420784
+SHA256: b22d5b13958a9ea1d60a138be6e0775da0049699229c1ee159d457ee982610b8
+MD5sum: d0ace1cb589be425b803008454ee3153
+
 Package: ellekit
 Priority: optional
 Maintainer: Dhinak G <dhinak@dhinak.net>
@@ -917,3 +1040,27 @@ Filename: debs/ws.hbang.alderis_1.2.3-8_2Bdebug_iphoneos-arm64e.deb
 Size: 1744732
 SHA256: e60962c80ce7abf048965f18628659acdd06e8c49cade86fb73bfdf97fdfc9ee
 MD5sum: 210ca1d2dd1ed492331fc33901e93659
+
+Package: com.xx.xhshooks
+Name: 小红书图层 小红薯
+Description: 小红书增强插件
+ * 默认移除一些广告
+ * 无水印保存图片、视频、live图、评论区图片，长按复制文案
+ * 放大图片双指长按可保存高分辨率图片
+ * APP设置界面右上角打开插件界面或双指长按设置界面
+Maintainer: x✨
+Author: x✨
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm
+Version: 1.1.5-1
+Installed-Size: 3196
+Conflicts: com.xx.xhshook
+icon: https://TrollStoreX.Github.io/sileodepiction/XHS/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/XHS/js.json
+Section: Tweaks
+Depiction: https://peipei7-1.github.io/repo/depictions/com.xx.xhshooks.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.xx.xhshooks.json
+Filename: debs/xhshooks.deb
+Size: 915460
+SHA256: c1b2880b5d3b8da361fae82f8bcaca8da1e9f3fdd746c4ffc80f834cd635b2f8
+MD5sum: 26c36607fdf85d40222223ba144d3636
