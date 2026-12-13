@@ -19,22 +19,22 @@ MD5sum: 8cbdd417f18711785134d093cf2045b6
 Package: com.77mac.pinnedshot
 Name: 钉图
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader, com.axs.snapper4
-Maintainer: 77mac
-Author: 77mac
+Maintainer: Peip7
+Author: Peip7
 Description: 【必须搭配本源内的 Snapper 4 版本使用】本插件是 Snapper 4 的附属功能，自己不会截图、没有独立入口，未安装本源内的 Snapper 4 版本（com.axs.snapper4）就完全没反应。
  截图后把图片钉在屏幕最上层：可拖动、双指缩放、随时复制保存。Snapper 4 动作栏新增「钉住」按钮，点一下就把刚框选的那张图贴到屏幕最上层，原结果窗口不关、可继续标注保存。
  安装顺序：先在本源装 Snapper 4 版本（5.2.0-67+pin1，已随钉图一起上架），再装钉图，两个都装完 Respring 一次。
 Architecture: iphoneos-arm64
-Version: 1.0.1-18
+Version: 1.0.1-19
 Installed-Size: 520
 Section: Tweaks
 Icon: https://peipei7-1.github.io/repo/icons/com.77mac.pinnedshot.png
 Depiction: https://peipei7-1.github.io/repo/depictions/com.77mac.pinnedshot.json
 SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.77mac.pinnedshot.json
-Filename: debs/com.77mac.pinnedshot_1.0.1-18_iphoneos-arm64.deb
-Size: 117342
-SHA256: b48e1ecaa0d963a75d8f2fae0fadec9b4b047dd0fde402e2653cd169d0cf69e1
-MD5sum: b8a9380f07766801db277338d0b30c0c
+Filename: debs/com.77mac.pinnedshot_1.0.1-19_iphoneos-arm64.deb
+Size: 117332
+SHA256: 6a6b4491e987cfbbc4459be6e6a156e9e519bfa0ed57b5914b345f6427a9bbcc
+MD5sum: 6b0812f0b8e8170ddb505f8478b8976b
 
 Package: com.axs.snapper4
 Name: Snapper 4
