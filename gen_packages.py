@@ -39,6 +39,11 @@ BASE_URL = os.environ.get("REPO_BASE_URL", "https://peipei7-1.github.io/repo").r
 
 INDEX_FILES = ("Packages", "Packages.gz", "Packages.bz2")
 
+# Force a single Section for every package so the repo shows one category
+# instead of inheriting each upstream author's custom Section (e.g. Axs-Tweaks).
+# Set to None (or env REPO_SECTION="") to keep the original control value.
+SECTION_OVERRIDE = os.environ.get("REPO_SECTION", "Tweaks") or None
+
 
 def read_deb_control(path):
     """Extract the control file bytes from a .deb (ar archive)."""
@@ -128,6 +133,11 @@ def main():
         try:
             fields = parse_control(read_deb_control(full))
             fields = [(k, v) for k, v in fields if k.lower() != "sha256"]
+
+            # Normalize Section so the repo exposes a single category
+            if SECTION_OVERRIDE:
+                fields = [(k, v) for k, v in fields if k.lower() != "section"]
+                fields.append(("Section", SECTION_OVERRIDE))
 
             # Auto-detect optional Icon / Depiction by Package name
             pkg_name = next((v for k, v in fields if k.lower() == "package"), None)

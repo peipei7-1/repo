@@ -3,11 +3,11 @@ Name: 闹钟一键全开
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
 Maintainer: 77mac
 Author: 77mac
-Section: Tweaks
 Description: 时钟 App 闹钟列表导航栏居中一个切换按钮，有闹钟开着显示「一键关闭」、全关着显示「一键开启」，一键切换全部闹钟（含睡眠闹钟）。
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 356
+Section: Tweaks
 Icon: https://peipei7-1.github.io/repo/icons/com.77mac.alarmallon.png
 Depiction: https://peipei7-1.github.io/repo/depictions/com.77mac.alarmallon.json
 SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.77mac.alarmallon.json
@@ -21,13 +21,13 @@ Name: 钉图
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader, com.axs.snapper4
 Maintainer: 77mac
 Author: 77mac
-Section: Tweaks
 Description: 【必须搭配本源内的 Snapper 4 版本使用】本插件是 Snapper 4 的附属功能，自己不会截图、没有独立入口，未安装本源内的 Snapper 4 版本（com.axs.snapper4）就完全没反应。
  截图后把图片钉在屏幕最上层：可拖动、双指缩放、随时复制保存。Snapper 4 动作栏新增「钉住」按钮，点一下就把刚框选的那张图贴到屏幕最上层，原结果窗口不关、可继续标注保存。
  安装顺序：先在本源装 Snapper 4 版本（5.2.0-67+pin1，已随钉图一起上架），再装钉图，两个都装完 Respring 一次。
 Architecture: iphoneos-arm64
 Version: 1.0.1-18
 Installed-Size: 520
+Section: Tweaks
 Icon: https://peipei7-1.github.io/repo/icons/com.77mac.pinnedshot.png
 Depiction: https://peipei7-1.github.io/repo/depictions/com.77mac.pinnedshot.json
 SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.77mac.pinnedshot.json
@@ -58,7 +58,6 @@ Description: 这是一款截图工具。
  * 2、URL 触发：支持手势插件通过 prefs:root=snapper4_freeze（冻结）/ prefs:root=snapper4_long（长截图）系统深链触发。
 Maintainer: Axs <qiaozhini000@163.com>
 Author: Axs <qiaozhini000@163.com>
-Section: Axs-Tweaks
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
 Icon: https://axs66.github.io/pro/icon/snapper.png
@@ -66,6 +65,7 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-67+pin1
 Installed-Size: 1952
+Section: Tweaks
 Icon: https://peipei7-1.github.io/repo/icons/com.axs.snapper4.png
 Depiction: https://peipei7-1.github.io/repo/depictions/com.axs.snapper4.json
 SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.axs.snapper4.json
@@ -135,11 +135,11 @@ Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
  Repo: https://repo.ya-ebal.mom
 Maintainer: evgeniy558
 Author: evgeniy558
-Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader
 Architecture: iphoneos-arm64e
 Version: 3.0-beta-6
 Installed-Size: 9110
+Section: Tweaks
 Icon: https://peipei7-1.github.io/repo/icons/com.evgeniy558.controlcenter18.png
 Depiction: https://peipei7-1.github.io/repo/depictions/com.evgeniy558.controlcenter18.json
 SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.evgeniy558.controlcenter18.json
@@ -153,11 +153,11 @@ Name: 重启/注销（控制中心顶部按钮）
 Description: 控制中心右上角电量文字上方电源按钮，点击/长按弹注销、重启、关机菜单并真正执行；按钮随控制中心下拉出现、收起消失。电源菜单内「查看诊断」直接导出日志，不依赖设置。
 Maintainer: wacljcr
 Author: wacljcr
-Section: Tweaks
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.17
 Installed-Size: 432
+Section: Tweaks
 Depiction: https://peipei7-1.github.io/repo/depictions/com.wacljcr.restartcctop.json
 SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.wacljcr.restartcctop.json
 Filename: debs/com.wacljcr.restartcctop_1.0.17.deb
