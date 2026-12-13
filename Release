@@ -2,15 +2,15 @@ Origin: 七七爱睡大懒觉
 Label: 七七爱睡大懒觉
 Suite: stable
 Codename: stable
-Date: Sun, 13 Dec 2026 11:52:16 +0000
+Date: Sun, 13 Dec 2026 11:52:31 +0000
 Architectures: iphoneos-arm64 iphoneos-arm all
 Components: main
 Description: 七七爱睡大懒觉的 iOS 越狱插件源
 MD5Sum:
  d8750c88022cd271b5c3915a8e3870f2            11713 Packages
- 9e6ef197a8e89d0bdcd1fe8416e822ec             5181 Packages.gz
+ ce7904c6d9e9766c4467897d5671e99f             5181 Packages.gz
  0c26953e3dc3cc7a79e61e2d2a77c16a             4828 Packages.bz2
 SHA256:
  db1d00558a63e1a8e58cd0ac221bc4c6e16bfc3054ac9f079de82b6135160043            11713 Packages
- efe74db95d909c1693650eb6f4ec96356fa4f36fcacdc85062caf6a30bada5e4             5181 Packages.gz
+ 1f0494d8119c556b6b262c1790a7d6911baa929612a09c5112e06a0288b5ad1d             5181 Packages.gz
  cd4aac294ff6c99d89fd8fc6a489fe0cf1e156ab5d14a20bcafcc6912859fb3c             4828 Packages.bz2
