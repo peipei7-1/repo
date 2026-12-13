@@ -16,6 +16,64 @@ Size: 20352
 SHA256: 84f3c14ef176bae43cc725d7db60570745c21250c7caa1343f160eeeadcc2176
 MD5sum: 8cbdd417f18711785134d093cf2045b6
 
+Package: com.77mac.pinnedshot
+Name: 钉图
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Recommends: com.axs.snapper4
+Maintainer: 77mac
+Author: 77mac
+Section: Tweaks
+Description: 截图后把图片钉在屏幕最上层：可拖动、双指缩放、随时复制保存。
+ Snapper 4 动作栏新增「钉住」按钮，点一下就把刚框选的那张图贴到屏幕最上层，原结果窗口不关、可继续标注保存。
+Architecture: iphoneos-arm64
+Version: 1.0.1-14
+Installed-Size: 520
+Icon: https://peipei7-1.github.io/repo/icons/com.77mac.pinnedshot.png
+Depiction: https://peipei7-1.github.io/repo/depictions/com.77mac.pinnedshot.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.77mac.pinnedshot.json
+Filename: debs/com.77mac.pinnedshot_1.0.1-14_iphoneos-arm64.deb
+Size: 116804
+SHA256: 47be920db85cf645c7369de60a60ff1e399997e8d0fedb957f84f1f51b0e49a6
+MD5sum: bb4a6ac9e84cc5d18e13f580fe5ff2dc
+
+Package: com.axs.snapper4
+Name: Snapper 4
+Description: 这是一款截图工具。
+ * 一、基本设置
+ * 1、移动标记：开启后标注内容可拖动调整位置；
+ * 2、功能开关与排序：设置面板内可开关并拖拽排序全部功能。
+ * 二、触发方式
+ * 1、音量增+电源键=：可选系统截图或插件截图；
+ * 2、长按音量减→插件截图：开启后长按音量减约 0.2 秒调出冻结模式。
+ * 三、截图设置
+ * 1、截图仅复制：截图后仅复制到剪贴板；
+ * 2、长截图方式：滚动拼接 / 一镜到底，智能帧匹配自动拼接；
+ * 四、AI 服务（识别与翻译）
+ * 1、Sileo：Sileo 描述页长按翻译纯文本，翻译方式可选百度翻译或 AI 翻译；
+ * 2、AI 互译与问答：中英文互译与中文问答，支持自定义提示词与 AI 对话模式，半屏浮层展示；
+ * 3、文字识别 (OCR)：模型识别截图文字，半屏浮层展示、涂抹选择、一键复制；
+ * 4、百度翻译：自动检测语言双向翻译（中文↔外语），支持图片翻译 / 文本翻译双通道。
+ * 五、扩展功能
+ * 1、截图标记：颜色/箭头/自由画线/文字/矩形/圆形/高亮/马赛克/撤回/删除/保存/复制；
+ * 2、URL 触发：支持手势插件通过 prefs:root=snapper4_freeze（冻结）/ prefs:root=snapper4_long（长截图）系统深链触发。
+Maintainer: Axs <qiaozhini000@163.com>
+Author: Axs <qiaozhini000@163.com>
+Section: Axs-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-67+pin1
+Installed-Size: 1952
+Icon: https://peipei7-1.github.io/repo/icons/com.axs.snapper4.png
+Depiction: https://peipei7-1.github.io/repo/depictions/com.axs.snapper4.json
+SileoDepiction: https://peipei7-1.github.io/repo/depictions/com.axs.snapper4.json
+Filename: debs/com.axs.snapper4_5.2.0-67+pin1_iphoneos-arm64.deb
+Size: 654198
+SHA256: ae5cf5e8200efcb10385ba1422379190e9a4480622d9dc26b9b1e5aa62879118
+MD5sum: 6a9a378d39293e70a5fea0e5a4f91786
+
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18
 Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
